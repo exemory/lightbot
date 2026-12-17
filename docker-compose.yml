@@ -1,0 +1,21 @@
+services:
+  lightbot:
+    build:
+      context: .
+      args:
+        VERSION: ${VERSION:-dev}
+    image: lightbot:latest
+    env_file: .env
+    environment:
+      DATA_DIR: /data
+    volumes:
+      - lightbot-data:/data
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  lightbot-data:

@@ -1,0 +1,16 @@
+.git
+.env
+.env.*
+!.env.example
+data/
+*.db
+/lightbot
+/bin/
+/dist/
+*.test
+*.out
+coverage.*
+.idea/
+.vscode/
+.DS_Store
+.claude/

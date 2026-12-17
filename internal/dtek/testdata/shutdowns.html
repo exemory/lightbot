@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="csrf-param" content="_csrf-dtek-krem">
+<meta name="csrf-token" content="tok-1&amp;abc==">
+<meta content="/ua/ajax" name="ajaxUrl">
+<meta property="og:title" content="Відключення електроенергії">
+<title>Графіки відключень | ДТЕК Київські регіональні електромережі</title>
+<link rel="stylesheet" href="/css/main.css?v=123">
+<script src="/js/jquery.min.js"></script>
+<script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());</script>
+<script>if (typeof DisconSchedule !== 'undefined' && DisconSchedule.fact == null) { console.log('no data'); }</script>
+</head>
+<body>
+<header class="header"><a href="/ua">ДТЕК</a></header>
+<div class="discon-schedule" data-x="{&quot;a&quot;:1}"></div>
+<script type="text/javascript">
+var DisconSchedule = DisconSchedule || {};
+DisconSchedule.streets = {"с. Гореничі":["Без вулиці","пров. Шевченка","вул. Салютна"],"м. Біла Церква":["вул. Чорних Запорожців","вул. \"Лесі\" Українки"],"с. Пусте":[]}
+DisconSchedule.preset = {"days":{"1":"Понеділок","2":"Вівторок","3":"Середа","4":"Четвер","5":"П’ятниця","6":"Субота","7":"Неділя"},"days_mini":{"1":"Пн","2":"Вт","3":"Ср","4":"Чт","5":"Пт","6":"Сб","7":"Нд"},"sch_names":{"GPV1.1":"Черга 1.1","GPV4.2":"Черга 4.2"},"time_zone":{"1":["00-01","00:00","01:00"],"24":["23-24","23:00","24:00"]},"time_type":{"yes":"Світло є","maybe":"Можливо відключення","no":"Світла немає","first":"Світла не буде перші 30 хв.","second":"Світла не буде другі 30 хв","mfirst":"Світла можливо не буде перші 30 хв.","msecond":"Світла можливо не буде другі 30 хв"},"data":{"GPV1.1":{"1":{"1":"maybe","2":"yes"},"3":{"5":"maybe","6":"mfirst"}},"GPV4.2":[]},"updateFact":"15.12.2026 16:06"}
+DisconSchedule.showCurOutage = true
+DisconSchedule.currentWeekDayIndex = 2
+DisconSchedule.fact = {"data":{"1797285600":{"GPV1.1":{"1":"yes","7":"no","8":"no","9":"no","10":"no","11":"first","16":"second","17":"no","18":"no","19":"no","20":"no","21":"no","22":"no","24":"maybe"},"GPV4.2":{"1":"yes","2":"msecond"},"GPV6.2":[]},"1797372000":{"GPV1.1":{"1":"no","2":"no"}}},"update":"15.12.2026 16:06","today":1797285600}
+</script>
+<script>console.log("DisconSchedule.factory = 1; }");</script>
+<footer>© ДТЕК</footer>
+</body>
+</html>
