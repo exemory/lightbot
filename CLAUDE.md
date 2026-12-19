@@ -19,6 +19,10 @@ make run        # go run with .env loaded
 make docker     # docker build (Dockerfile: golang:1.27-alpine -> distroless static nonroot)
 docker compose up -d --build
 ```
+Release: push tag `vX.Y.Z` -> `.github/workflows/release.yml` (lint, test, then multi-arch push of
+`ghcr.io/exemory/lightbot:X.Y.Z`; the Dockerfile cross-compiles via `BUILDPLATFORM`/`TARGETARCH`, no QEMU).
+Deployment manifests live in the homelab repo, not here. One instance per token (long polling + bbolt lock).
+
 Done = `gofmt -l .` empty, `go build ./... && go vet ./... && go test -race ./...` green, `go mod tidy` no diff.
 
 ## Package map

@@ -124,3 +124,15 @@ make lint   # gofmt + go vet
 ```
 Tests use `httptest` servers and fakes only; they never contact DTEK, the mirror or Telegram. See `CLAUDE.md` for
 architecture notes.
+
+### Releases
+
+Pushing a semver tag publishes a multi-arch (amd64, arm64) image to GitHub Container Registry
+(`.github/workflows/release.yml`, which runs lint and tests first):
+
+```sh
+git tag v1.2.3 && git push origin v1.2.3   # -> ghcr.io/exemory/lightbot:1.2.3 and :latest
+```
+
+Run a single instance per bot token: Telegram long polling and the bbolt database both allow only one consumer.
+Keep `DATA_DIR` on persistent storage; it holds the users and their live-message state.
